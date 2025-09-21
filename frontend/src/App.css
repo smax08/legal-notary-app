@@ -1,38 +1,150 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* Background gradient animation */
+.app-container {
   min-height: 100vh;
+  background: linear-gradient(-45deg, #6dd5ed, #2193b0, #cc2b5e, #753a88);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
   display: flex;
   flex-direction: column;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1a237e;
+}
+
+.nav-links a {
+  margin: 0 1rem;
+  color: #3949ab;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #1a237e;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.upload-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-btn:hover {
+  background: #0d47a1;
+}
+
+.hidden-input {
+  display: none;
+}
+
+/* Content cards */
+.content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.scroll-box {
+  background: #f5f5f5;
+  padding: 1rem;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.process-btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.process-btn:hover {
+  background: #1b5e20;
+}
+
+.qr {
+  margin-top: 1rem;
+  width: 180px;
+  height: 180px;
+}
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 2rem;
+  color: white;
+}
+
+.feature-buttons button {
+  margin: 0.5rem;
+  padding: 0.8rem 1.2rem;
+  background: #9e9e9e;
+  border: none;
+  border-radius: 8px;
+  cursor: not-allowed;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1rem;
+  background: rgba(0,0,0,0.7);
+  color: white;
 }
